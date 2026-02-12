@@ -1,22 +1,22 @@
+## Pizza Shop Application 🍕
 
+### Tech Stack
+- React
+- Node.js
+- Express
+- MongoDB
 
+### Features
+- User authentication
+- Add to cart
+- Order placement
 
+### What I Learned
+- Full-stack project structure
+- React frontend + Node backend
+- API integration
+- Debugging real-world issues
 
-## Demo Website
-👉 Live Demo :https://piza-delivery-shop.herokuapp.com/
-
-## Run Locally 🚀
-
-- git clone git@github.com/AbdulWahab0/Pizza-Shop.git
-- cd Piz-Shop
-- Run Backend
-  - npm install
-  - npm start
-- Run Frontend
-  - open new terminal
-  - cd frontend
-  - npm install
-  - npm start
-
-Let me know if you have any questions. [Email Abdul Wahab ](mailto:wahab3060h@gmail.com)
-
+### How to Run
+1. npm install
+2. npm start
